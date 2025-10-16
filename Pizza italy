@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Italy - القائمة</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      direction: rtl;
+      background-color: #000;
+      color: #f5d76e;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #f5d76e;
+      margin-bottom: 30px;
+    }
+
+    .menu {
+      max-width: 600px;
+      margin: auto;
+      background: #111;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    }
+
+    .item {
+      border-bottom: 1px solid #444;
+      padding: 15px 0;
+    }
+
+    .item:last-child {
+      border-bottom: none;
+    }
+
+    .name {
+      font-weight: bold;
+      font-size: 20px;
+      color: #f5d76e;
+    }
+
+    .desc {
+      color: #ccc;
+      font-size: 15px;
+    }
+
+    .price {
+      color: #f9e79f;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 30px;
+      color: #aaa;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🍕 Pizza Italy 🍕</h1>
+  <div class="menu">
+    <div class="item">
+      <div class="name">Pizza Carré</div>
+      <div class="desc">بيتزا مربعة الشكل لذّة لا تُقاوم</div>
+      <div class="price">20 دج</div>
+    </div>
+
+    <div class="item">
+      <div class="name">Pizza Viande</div>
+      <div class="desc">بيتزا باللحم المفروم والجبن الذائب</div>
+      <div class="price">30 دج</div>
+    </div>
+
+    <div class="item">
+      <div class="name">Pizza Poulet</div>
+      <div class="desc">بيتزا بالدجاج المتبّل وصلصة خاصة</div>
+      <div class="price">40 دج</div>
+    </div>
+
+    <div class="item">
+      <div class="name">Pizza 3 Fromages</div>
+      <div class="desc">مزيج من ثلاثة أنواع جبن فاخرة</div>
+      <div class="price">50 دج</div>
+    </div>
+  </div>
+
+  <footer>© 2025 Pizza Italy - كل الحقوق محفوظة</footer>
+</body>
+</html>
